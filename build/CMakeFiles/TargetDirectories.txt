@@ -1,0 +1,4 @@
+/home/aparn/distcache/build/CMakeFiles/server.dir
+/home/aparn/distcache/build/CMakeFiles/hash_ring_test.dir
+/home/aparn/distcache/build/CMakeFiles/edit_cache.dir
+/home/aparn/distcache/build/CMakeFiles/rebuild_cache.dir
